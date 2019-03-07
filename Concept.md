@@ -1,6 +1,6 @@
-#Strucktures
+# Strucktures
 
-##Clazz
+## Clazz
 Ein von der Technologie getrennte repräsentation.
 - Mapper
 - DTO
@@ -13,21 +13,21 @@ Ein von der Technologie getrennte repräsentation.
 - Event js/java?
 - html
 
-####Clazz Interface
+#### Clazz Interface
 - path and/or id
 
-####ClazzManager Interface
+#### ClazzManager Interface
 - getClazzName
 - findClazzes
 - readClazz
 - writeClazz
 
-####Elements To Build Clazz:
+#### Elements To Build Clazz:
 - Fields
 - Methods
 - Lamda
 
-##Pattern
+## Pattern
 Konzept mit clazz als start Punkt.
 - ClazzEditor
 - Funktion/Mapper Editor
@@ -43,10 +43,10 @@ Konzept mit clazz als start Punkt.
 - Stream Builder
 - Table Editor
 
-####Pattern Interface
+#### Pattern Interface
 - path and/or id
 
-####PatternManager Interface
+#### PatternManager Interface
 - getPatternName
 - findPattern
 - writePattern
@@ -54,7 +54,7 @@ Konzept mit clazz als start Punkt.
 - getUrl
 
 
-####interpreter:
+#### interpreter:
 - ClazzInterpreter
 - Mapper
 - CallChain
@@ -63,7 +63,7 @@ Konzept mit clazz als start Punkt.
 - Query builder
 - table/list
 
-##System
+## System
 Konzept mit gültig für das ganze Projekt.
 - ERM
 - InterfaceFinder
@@ -79,11 +79,11 @@ Konzept mit gültig für das ganze Projekt.
 - Unit Test Monitor
 - DB-Tables 2 Entity
 
-####System Interface
+#### System Interface
 - getUrl
 - start
 
-##Domain
+## Domain
 Ermögliglicht das verwalten von Projekt übgergreifenden Konzepten.
 - Top level Dependency Manager
 - Konfiguration Manager
@@ -95,7 +95,7 @@ Ermögliglicht das verwalten von Projekt übgergreifenden Konzepten.
 - Projekt builder
 - Top level Documentation
 
-#Workbench meta
+# Workbench meta
 - Technologie Stack builder
 - Technologie Shop
 - Domain installer/setup
